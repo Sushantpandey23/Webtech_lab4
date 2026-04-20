@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<registrations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="registrations.xsd">
+    <registration>
+        <studentId>231</studentId>
+        <studentName>vxcv</studentName>
+        <courseCode>zcxcz</courseCode>
+        <courseTitle>zzv</courseTitle>
+        <semester>2</semester>
+    </registration>
+    <registration>
+        <studentId>432</studentId>
+        <studentName>ds</studentName>
+        <courseCode>xx</courseCode>
+        <courseTitle>cvz</courseTitle>
+        <semester>xx</semester>
+    </registration>
+</registrations>
